@@ -19,7 +19,7 @@
 
   # make sure to update terraform and apply to have the PCIe passthrough before adding imports for hardware modules
   imports = [
-    # ../../nixos-modules/gpu-intel-quicksync.nix
+    ../../nixos-modules/gpu-intel-quicksync.nix
     # ../../nixos-modules/gpu-nvidia.nix
   ];
 }

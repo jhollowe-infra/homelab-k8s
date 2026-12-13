@@ -10,6 +10,7 @@
     ../../nixos-modules/longhorn-disk-grow.nix
     ../../nixos-modules/longhorn-disk-alert.nix
     ../../nixos-modules/node-exporter.nix
+    ../../nixos-modules/container-image-sizes.nix
     ../../nixos-modules/oom-alert.nix
   ];
 
@@ -70,4 +71,7 @@
   systemd.tmpfiles.rules = [
     "L+ /usr/bin/iscsiadm - - - - /run/current-system/sw/bin/iscsiadm"
   ];
+
+  # Enable container image size collection
+  homelabContainerImageSizes.enable = true;
 }

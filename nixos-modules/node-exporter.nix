@@ -22,6 +22,10 @@
     # it explicitly since systemd unit state is one of the host-level
     # signals this module exists to report (see comment above).
     enabledCollectors = [ "systemd" ];
+    # Enable textfile collector for custom metrics (e.g., container image sizes)
+    extraFlags = [
+      "--collector.textfile.directory=/var/lib/node_exporter/textfile_collector"
+    ];
     openFirewall = true;
   };
 }

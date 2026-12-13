@@ -41,7 +41,8 @@ let
 
 
     parents = {r[0]: r[1] if len(r) == 3 else None for r in snapshots("ls")}
-    sizes = {r[0]: int(r[1]) for r in snapshots("usage", "-b")}
+    # usage output: KEY SIZE INODES (SIZE is second-to-last column)
+    sizes = {r[0]: int(r[-2]) for r in snapshots("usage", "-b") if len(r) >= 2}
 
     images = crictl("images")["images"]
     packed, unpacked, used = [], [], set()

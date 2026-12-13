@@ -107,10 +107,6 @@ image/
 terraform/
   modules/vm/             one k8s node VM: blank disks, ISO boot, hostpci
   *.tf, terraform.tfvars.example
-cluster-bootstrap/
-  democratic-csi-truenas-values.yaml Helm values for the TrueNAS NFS tier
-                                      (Longhorn's Helm values live in
-                                      homelab-apps's infra/longhorn)
 secrets/
   *.sops.yaml.example     templates — copy, fill in, then `sops -e -i`
 scripts/

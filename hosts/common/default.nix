@@ -45,10 +45,10 @@
     options = "--delete-older-than 30d";
   };
 
-  services.journald.extraConfig = ''
-    SystemMaxUse=1G
-    MaxRetentionSec=1month
-  '';
+  services.journald.settings.Journal = {
+    SystemMaxUse = "1G";
+    MaxRetentionSec = "1month";
+  };
 
   networking.firewall.enable = true;
   networking.firewall.allowedTCPPorts = [ 22 ];

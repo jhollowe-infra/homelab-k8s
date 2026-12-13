@@ -2,13 +2,13 @@
   description = "homelab-k8s: NixOS + k3s cluster config and Proxmox VM tooling";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     disko = {
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     colmena = {
-      url = "github:nix-community/colmena/v0.5.0";
+      url = "github:nix-community/colmena/v0.6.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     sops-nix = {
